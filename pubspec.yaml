@@ -1,0 +1,36 @@
+name: taskati
+description: "A new Flutter project."
+publish_to: "none"
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_svg: ^2.2.4
+  gap: ^3.0.1
+  lottie: ^3.3.2
+
+dev_dependencies:
+  flutter_lints: ^6.0.0
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/icons/
+    - assets/images/
+
+  fonts:
+    - family: LexendDeca
+      fonts:
+        - asset: assets\font\LexendDeca-Bold.ttf
+          weight: 700
+        - asset: assets\font\LexendDeca-SemiBold.ttf
+          weight: 600
+        - asset: assets\font\LexendDeca-Regular.ttf
+          weight: 400
