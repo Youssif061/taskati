@@ -6,20 +6,19 @@ import 'package:taskati/core/styles/fonts.dart';
 
 class Appthem {
   static ThemeData get light => ThemeData(
-    scaffoldBackgroundColor: AppColors.whitecolor,
+    scaffoldBackgroundColor: Colors.transparent,
     fontFamily: AppFont.LexendDeca,
     colorScheme: ColorScheme.fromSeed(
       seedColor: AppColors.ColorPrimary,
       onSurface: AppColors.ColorBlack,
     ),
     appBarTheme: AppBarThemeData(
-      backgroundColor: AppColors.whitecolor,
+      backgroundColor: Colors.transparent,
       surfaceTintColor: Colors.transparent,
       elevation: 0,
       titleTextStyle: TextStyles.Title.copyWith(
         color: AppColors.ColorBlack,
         fontFamily: AppFont.LexendDeca,
-        fontWeight: FontWeight.w600,
       ),
       systemOverlayStyle: SystemUiOverlayStyle.dark,
     ),

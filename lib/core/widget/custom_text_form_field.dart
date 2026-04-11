@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:taskati/core/styles/colors.dart';
 
 class CustomTextFormField extends StatelessWidget {
   const CustomTextFormField({
@@ -23,23 +24,35 @@ class CustomTextFormField extends StatelessWidget {
   final String? Function(String?)? validator;
   @override
   Widget build(BuildContext context) {
-    return TextFormField(
-      keyboardType: keyboardType,
-      decoration: InputDecoration(
-        // prefixIcon: Icon(Icons.email),
-        suffixIcon: suffix_Icon,
-        prefixIcon: prefixIcon,
-        fillColor: fill_color,
-        filled: true,
-        //labelText:  "Enter your email",
-        hintStyle: Styles?.copyWith(color: Text_Styles),
-        hintText: text,
-        border: OutlineInputBorder(
-          borderRadius: BorderRadius.circular(20),
-          borderSide: BorderSide.none,
-        ),
+    return Container(
+      decoration: BoxDecoration(
+        boxShadow: [
+          BoxShadow(
+            color: AppColors.ColorSecondery.withValues(alpha: 0.1),
+            blurRadius: 6,
+            spreadRadius: 1,
+          ),
+        ],
       ),
-      validator: validator,
+
+      child: TextFormField(
+        keyboardType: keyboardType,
+        decoration: InputDecoration(
+          // prefixIcon: Icon(Icons.email),
+          suffixIcon: suffix_Icon,
+          prefixIcon: prefixIcon,
+          fillColor: fill_color,
+          filled: true,
+          //labelText:  "Enter your email",
+          hintStyle: Styles?.copyWith(color: Text_Styles),
+          hintText: text,
+          border: OutlineInputBorder(
+            borderRadius: BorderRadius.circular(20),
+            borderSide: BorderSide.none,
+          ),
+        ),
+        validator: validator,
+      ),
     );
   }
 }

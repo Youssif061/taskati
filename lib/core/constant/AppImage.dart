@@ -1,9 +1,9 @@
 class AppImage {
   static const String Background = 'assets/images/Background.png';
   static const String Logo = 'assets/images/Logo.json';
+  static const String ImageForMe = 'assets/images/ImageForMe.png';
 
   static const String User = 'assets/icons/User.svg';
-
   static const String Arrow_Down = 'assets/icons/Arrow_Down.svg';
   static const String Arrow_Left = 'assets/icons/Arrow_Left.svg';
   static const String calendar = 'assets/icons/calendar.svg';
